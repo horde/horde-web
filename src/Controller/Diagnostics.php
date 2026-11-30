@@ -110,7 +110,6 @@ class Diagnostics implements RequestHandlerInterface
                 if (!str_contains($name, 'storage')) {
                     continue;
                 }
-                $prop->setAccessible(true);
                 $value = $prop->getValue($cache);
                 if (is_object($value)) {
                     $info['storage_class'] = get_class($value);
