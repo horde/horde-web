@@ -23,7 +23,7 @@
         <li><a href="https://www.facebook.com/hordeproject" class="facebook">Facebook</a></li>
         <li><a href="https://github.com/horde" class="github">GitHub</a></li>
         <li><a href="https://openhub.net/p/horde" class="ohloh">OpenHub</a></li>
-        <li><a rel="me" href="https://floss.social/@horde" class="mastodon">Mastodon</a></li>
+        <li><a rel="me" href="https://phpc.social/@horde" class="mastodon">Mastodon</a></li>
       </ul>
     </div>
     <?php echo $this->render('contact'); ?>
