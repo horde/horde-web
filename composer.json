@@ -44,7 +44,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "1.x-dev"
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
